@@ -1,0 +1,27 @@
+import { Injectable, computed, signal } from '@angular/core';
+import { Produit } from '../product-card/product-card';
+
+@Injectable()
+export class PanierService {
+
+  readonly articles = signal<Produit[]>([]);
+
+  readonly nombre = computed(() =>
+    this.articles().length
+  );
+
+  readonly total = computed(() =>
+    this.articles().reduce(
+      (somme, produit) => somme + produit.prix,
+      0
+    )
+  );
+
+  ajouter(produit: Produit) {
+    this.articles.update(liste => [...liste, produit]);
+  }
+
+  vider() {
+    this.articles.set([]);
+  }
+}
