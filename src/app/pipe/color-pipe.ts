@@ -1,3 +1,4 @@
+
 import { Pipe, PipeTransform } from '@angular/core';
 
 @Pipe({
@@ -5,7 +6,6 @@ import { Pipe, PipeTransform } from '@angular/core';
   standalone: true
 })
 export class ColorPipe implements PipeTransform {
-
   transform(title: string): string {
     if (title.length > 10) {
       return 'red';

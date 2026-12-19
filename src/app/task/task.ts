@@ -1,3 +1,4 @@
+
 import { Component, signal, computed } from '@angular/core';
 import { DatePipe, UpperCasePipe } from '@angular/common';
 import { ColorPipe } from '../pipe/color-pipe';
@@ -13,7 +14,7 @@ export interface TaskItem {
   standalone: true,
   imports: [DatePipe, UpperCasePipe, ColorPipe],
   templateUrl: './task.html',
-  styleUrl: './task.css'
+  styleUrl: './task.css',
 })
 export class Task {
   i = 0;
@@ -50,13 +51,13 @@ export class Task {
     const newItem: TaskItem = {
       id: this.i++,
       title: sampleTitle,
-      date: new Date()
+      date: new Date(),
     };
 
     this.list.push({
       id: newItem.id,
       title: newItem.title,
-      date: newItem.date ?? new Date()
+      date: newItem.date ?? new Date(),
     });
 
     this.add(newItem);
