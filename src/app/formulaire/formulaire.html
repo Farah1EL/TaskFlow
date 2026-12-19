@@ -1,0 +1,27 @@
+
+<h2>Formulaire</h2>
+
+<form (ngSubmit)="envoyer()">
+
+  <div>
+    <label>Email :</label>
+    <input
+      type="email"
+      name="email"
+      [ngModel]="email()"
+      (ngModelChange)="email.set($event)"
+      placeholder="exemple@mail.com"
+    />
+  </div>
+
+  <div>
+    <app-champ-nom [(nom)]="nom" />
+  </div>
+
+  <button type="submit">Envoyer</button>
+  <button type="button" (click)="effacer()">Effacer</button>
+
+</form>
+
+<p>Email : {{ email() }}</p>
+<p>Nom : {{ nom() }}</p>

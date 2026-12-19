@@ -4,12 +4,13 @@ import { About } from './about/about';
 import { Task } from './task/task';
 import { Courses } from './courses/courses';
 import { Catalogue } from './catalogue/catalogue';
-
+import { Formulaire } from './formulaire/formulaire';
 export const routes: Routes = [
   { path: '', component: Home },
   { path: 'task', component: Task },
   { path: 'about', component: About },
   { path: 'courses', component: Courses },
-{ path: 'catalogue', component: Catalogue }
+{ path: 'catalogue', component: Catalogue },
+{ path: 'formulaire', component: Formulaire }
 
 ];
