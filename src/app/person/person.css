@@ -1,0 +1,7 @@
+.carte {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px 0;
+  max-width: 400px;
+}

@@ -1,2 +1,17 @@
-<app-header></app-header>
-<router-outlet></router-outlet>
+
+<header>
+  <h1>TaskFlow</h1>
+</header>
+
+<nav>
+  <a routerLink="/home" routerLinkActive="active">Home</a>
+  <a routerLink="/tasks" routerLinkActive="active">Tasks</a>
+  <a routerLink="/about" routerLinkActive="active">About</a>
+  <a routerLink="/courses" routerLinkActive="active">Courses</a>
+  <a routerLink="/catalogue" routerLinkActive="active">Catalogue</a>
+  <a routerLink="/formulaire" routerLinkActive="active">Formulaire</a>
+</nav>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
