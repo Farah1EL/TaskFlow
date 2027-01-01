@@ -4,12 +4,14 @@
 </header>
 
 <nav>
-  <a routerLink="/home" routerLinkActive="active">Home</a>
-  <a routerLink="/tasks" routerLinkActive="active">Tasks</a>
+  <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+  <a routerLink="/task" routerLinkActive="active">Tasks</a>
   <a routerLink="/about" routerLinkActive="active">About</a>
   <a routerLink="/courses" routerLinkActive="active">Courses</a>
   <a routerLink="/catalogue" routerLinkActive="active">Catalogue</a>
   <a routerLink="/formulaire" routerLinkActive="active">Formulaire</a>
+  <a routerLink="/personnes" routerLinkActive="active">Personnes</a>
+  <a routerLink="/recettes" routerLinkActive="active">Recettes</a>
 </nav>
 
 <main>

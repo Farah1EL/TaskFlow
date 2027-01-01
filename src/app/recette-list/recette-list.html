@@ -1,0 +1,21 @@
+<h2>Recettes (API DummyJSON)</h2>
+
+@if (chargement()) {
+  <p>Chargement...</p>
+} @else if (erreur()) {
+  <p class="erreur">{{ erreur() }}</p>
+} @else {
+  <div class="grille">
+    @for (r of recettes(); track r.id) {
+      <article class="carte">
+        <img [src]="r.image" [alt]="r.name" />
+        <h3>{{ r.name }}</h3>
+        <p>Cuisine : {{ r.cuisine }}</p>
+        <p>Préparation : {{ r.prepTimeMinutes }} min</p>
+        <p>Note : {{ r.rating }} / 5</p>
+      </article>
+    } @empty {
+      <p>Aucune recette.</p>
+    }
+  </div>
+}
